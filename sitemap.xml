@@ -121,6 +121,12 @@
         <priority>0.7</priority>
     </url>
     <url>
+        <loc>https://rastoai.sk/clanky/claude-opus-sonnet-5-6.html</loc>
+        <lastmod>2026-12-22</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.7</priority>
+    </url>
+    <url>
         <loc>https://rastoai.sk/clanky/ai-prva-linia-podpory.html</loc>
         <lastmod>2026-11-10</lastmod>
         <changefreq>monthly</changefreq>

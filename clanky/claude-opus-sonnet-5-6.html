@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="sk" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Anthropic vydal Claude Opus 5.6 a Sonnet 5.6. Čo to mení vo vašej práci? | Rasťo Kozlík</title>
+    <meta name="description" content="Anthropic vydal Claude Opus 5.6 a Sonnet 5.6 za rovnakú cenu ako predchodcov. Čo z toho využijete pri kontrole dokumentov a úprave prezentácií.">
+    <meta name="robots" content="index, follow">
+    <link rel="canonical" href="https://rastoai.sk/clanky/claude-opus-sonnet-5-6.html">
+    <meta property="og:type" content="article">
+    <meta property="og:locale" content="sk_SK">
+    <meta property="og:title" content="Anthropic vydal Claude Opus 5.6 a Sonnet 5.6. Čo to mení vo vašej práci?">
+    <meta property="og:description" content="Anthropic vydal Claude Opus 5.6 a Sonnet 5.6 za rovnakú cenu ako predchodcov. Čo z toho využijete pri kontrole dokumentov a úprave prezentácií.">
+    <meta property="og:url" content="https://rastoai.sk/clanky/claude-opus-sonnet-5-6.html">
+
+    <!-- Tailwind CSS -->
+        <!-- ===== Brand: favicon a ikony (Brand Kit 1 – červený) ===== -->
+    <link rel="icon" type="image/svg+xml" href="../assets/logo/favicon_RK_cervena.svg">
+    <link rel="alternate icon" type="image/png" href="../assets/logo/favicon_RK_cervena.png">
+    <link rel="apple-touch-icon" href="../assets/logo/favicon_RK_cervena.png">
+    <meta name="theme-color" content="#E60000" media="(prefers-color-scheme: light)">
+    <meta name="theme-color" content="#111111" media="(prefers-color-scheme: dark)">
+
+    <!-- ===== Brand: typografia Inter ===== -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <style>
+        html, body { font-family: 'Inter', ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Arial, sans-serif; }
+        h1, h2, h3, h4, h5, h6 { font-family: 'Inter', ui-sans-serif, system-ui, sans-serif; }
+        h1 { letter-spacing: -0.02em; }
+        h2, h3 { letter-spacing: -0.01em; }
+        code, pre, kbd, samp, .font-mono, .prompt { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; }
+    </style>
+
+    <link rel="stylesheet" href="../assets/tailwind.css">
+    <script>
+        try {
+            const s = localStorage.getItem('rk-theme');
+            if (s === 'dark' || (!s && window.matchMedia('(prefers-color-scheme: dark)').matches)) {
+                document.documentElement.classList.add('dark');
+            }
+        } catch (e) {}
+    </script>
+
+
+    <style>
+        .icon { width: 24px; height: 24px; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+        .art h2 { font-size: 1.6rem; line-height: 1.3; font-weight: 800; margin: 2.4rem 0 1rem; }
+        .art h3 { font-size: 1.2rem; font-weight: 700; margin: 1.8rem 0 .7rem; }
+        .art p  { margin: 0 0 1.1rem; line-height: 1.75; }
+        .art ul, .art ol { margin: 0 0 1.2rem 1.4rem; line-height: 1.7; }
+        .art ul { list-style: disc; }
+        .art ol { list-style: decimal; }
+        .art li { margin-bottom: .45rem; }
+        .art strong { font-weight: 700; }
+        .art .tip { border-left: 4px solid #E60000; padding: .9rem 1.2rem; border-radius: 0 .75rem .75rem 0; margin: 1.4rem 0; }
+        .art .prompt-box { font-family: ui-monospace, monospace; font-size: .9rem; padding: 1rem 1.2rem; border-radius: .75rem; margin: 1rem 0 1.4rem; }
+        .art table { width: 100%; border-collapse: collapse; margin: 1rem 0 1.5rem; font-size: .92rem; }
+        .art th { text-align: left; font-weight: 700; padding: .6rem .8rem; border-bottom: 2px solid #E60000; }
+        .art td { padding: .6rem .8rem; border-bottom: 1px solid rgba(128,128,128,.25); vertical-align: top; }
+    </style>
+</head>
+<body class="font-sans text-[#333333] dark:text-gray-300 bg-white dark:bg-[#0a0a0a] min-h-screen transition-colors duration-300">
+
+<svg xmlns="http://www.w3.org/2000/svg" class="hidden">
+    <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/></symbol>
+    <symbol id="i-moon" viewBox="0 0 24 24"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></symbol>
+    <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></symbol>
+    <symbol id="i-back" viewBox="0 0 24 24"><path d="m12 19-7-7 7-7"/><path d="M19 12H5"/></symbol>
+</svg>
+
+<nav class="sticky top-0 z-50 bg-white/90 dark:bg-[#0a0a0a]/90 backdrop-blur border-b border-gray-100 dark:border-gray-800 py-3">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex justify-between items-center">
+        <a href="../index.html" class="flex items-center gap-3 font-bold text-xl tracking-tighter text-black dark:text-white" aria-label="Rasťo Kozlík – AI Konzultant, domov">
+            <img src="../assets/logo/znacka_RK_svetla.svg" alt="Rasťo Kozlík – značka RK" width="106" height="40" class="h-8 w-auto shrink-0 block dark:hidden">
+            <img src="../assets/logo/znacka_RK.svg" alt="" aria-hidden="true" width="106" height="40" class="h-8 w-auto shrink-0 hidden dark:block">
+            <span class="hidden sm:inline">Rasťo <span class="text-[#E60000]">Kozlík</span></span> <span class="hidden sm:inline text-[#54595F] font-light">|</span> <span class="hidden sm:inline text-xs uppercase tracking-widest font-medium mt-1 text-[#54595F] dark:text-gray-400">AI Konzultant</span>
+        </a>
+        <div class="flex items-center gap-3">
+            <a href="./" class="flex items-center gap-2 text-sm font-medium text-[#333333] dark:text-gray-300 hover:text-[#E60000] transition-colors">
+                <svg class="icon w-4 h-4"><use href="#i-back"/></svg> Všetky články
+            </a>
+            <button data-theme-toggle aria-label="Prepnúť svetlý/tmavý režim" class="p-2 rounded-full text-[#333333] dark:text-gray-200 hover:bg-gray-100 dark:hover:bg-gray-800 transition-colors">
+                <svg class="icon w-5 h-5 hidden dark:block"><use href="#i-sun"/></svg>
+                <svg class="icon w-5 h-5 dark:hidden"><use href="#i-moon"/></svg>
+            </button>
+        </div>
+    </div>
+</nav>
+
+<main>
+<article class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8 py-14">
+
+    <header class="mb-10">
+        <span class="inline-flex items-center gap-2 bg-[#FFF5F5] dark:bg-[#E60000]/10 text-[#E60000] text-xs font-bold tracking-widest uppercase px-4 py-1.5 rounded-full border border-[#E60000]/20 dark:border-[#E60000]/30">Novinky</span>
+        <h1 class="text-3xl lg:text-5xl font-extrabold text-black dark:text-white mt-5 leading-tight">Anthropic vydal Claude Opus 5.6 a Sonnet 5.6. Čo to mení vo vašej práci?</h1>
+        <div class="flex items-center gap-4 mt-5 text-sm text-[#54595F] dark:text-gray-400">
+            <span class="flex items-center gap-1.5"><svg class="icon w-4 h-4"><use href="#i-clock"/></svg> 8 min čítania</span>
+            <span>·</span><span>December 2026</span>
+            <span>·</span><span>Rasťo Kozlík</span>
+        </div>
+    </header>
+
+    <div class="art text-[17px]">
+        <p class="text-lg font-medium text-black dark:text-white">Anthropic vydal 21. decembra dva nové modely, Claude Opus 5.6 a Claude Sonnet 5.6, obidva za rovnakú cenu za tokeny ako ich predchodcovia. V aplikácii Claude sú na všetkých platených plánoch a Sonnet 5.6 dostali ako predvolený model aj používatelia zadarmo. Nie je k tomu potrebné nič dokupovať ani prepínať tarifu, takže ak za Claude platíte, oba modely už máte k dispozícii. Zmena, ktorá sa v kancelárskej práci prejaví najviac, pritom nie je v písaní textov, ale v kontrole tých, ktoré už niekto napísal.</p>
+
+        <h2 class="text-black dark:text-white">Tri novinky v skratke</h2>
+        <ul>
+            <li><strong>Sonnet 5.6 našiel 94 % zámerne nasadených chýb v 540 stranách firemných dokumentov.</strong> Sonnet 5.5 ich našiel 65 %.</li>
+            <li><strong>Pri úprave prezentácie spravil správne všetkých 1 048 krokov.</strong> Predchádzajúca verzia 44 z nich minula.</li>
+            <li><strong>Do 3. januára beží na platených plánoch až dvojnásobné využitie.</strong> Vianočná akcia, ktorá je zhodou okolností ideálny čas na testovanie.</li>
+        </ul>
+
+        <h2 class="text-black dark:text-white">1. Čo sa zmenilo pre prácu s dokumentmi</h2>
+        <p>Najčastejšia veta, ktorú počúvam od majiteľov firiem, znie: „na písanie to používame, ale skontrolovať si po tom musíme všetko sami." Je to oprávnená námietka a práve v tomto smere sa toho pohlo asi najviac.</p>
+        <p>Podľa meraní, ktoré Anthropic zverejnil pri vydaní, zvládol Opus 5.6 tvorbu reportov z dát na 90,6 % oproti 86,9 % u Opusa 5.5. To je posun, ktorý v bežnej práci takmer nezbadáte. Rozdiel pri kontrole dokumentov je iný kaliber: z 65 % na 94 % nájdených chýb v 540 stranách podkladov je zmena, ktorá sa na výsledku prejaví hneď.</p>
+        <p>Dôvod je v type úlohy. Keď necháte model písať, posudzujete výsledok vy a chyba sa dá prepísať. Keď ho necháte kontrolovať, spoliehate sa na to, čo našiel, a prehliadnutá chyba ide ďalej. Preto je pri kontrole každé percento cennejšie než pri tvorbe.</p>
+        <div class="tip bg-[#FFF5F5] dark:bg-[#E60000]/8">
+            <p class="!mb-0"><strong>Pravidlo:</strong> model hľadá nezrovnalosti, podpisuje sa pod ne človek. Výstup z kontroly berte ako zoznam miest na overenie, nie ako verdikt.</p>
+        </div>
+        <p>Dôveruj, ale preveruj platí aj tu. Rozdiel je v tom, že sa tým ušetrí hodina listovania.</p>
+
+        <h2 class="text-black dark:text-white">2. Ktorý model si vybrať a kde ho nájdete</h2>
+        <div class="overflow-x-auto">
+        <table>
+            <tr><th></th><th>Sonnet 5.6</th><th>Opus 5.6</th></tr>
+            <tr><td><strong>Cena API za milión tokenov</strong></td><td>2 / 10 USD</td><td>4 / 20 USD</td></tr>
+            <tr><td><strong>V aplikácii Claude</strong></td><td>všetky platené plány, zadarmo predvolene</td><td>všetky platené plány</td></tr>
+            <tr><td><strong>Na čo sa hodí</strong></td><td>ohraničené zadania, bežná denná práca</td><td>dlhé a zložité zadania</td></tr>
+            <tr><td><strong>Typická úloha</strong></td><td>kontrola dokumentu, úprava prezentácie</td><td>analýza viacerých zdrojov naraz</td></tr>
+        </table>
+        </div>
+        <p>Pre väčšinu kancelárskej práce vystačíte so Sonnetom. Opus má zmysel vtedy, keď úloha trvá dlho a model si musí počas nej držať v hlave veľa vecí naraz, napríklad pri porovnávaní viacerých verzií zmluvy proti internej smernici.</p>
+
+        <h2 class="text-black dark:text-white">3. Ako to využijete na svojich oddeleniach</h2>
+        <ul>
+            <li><strong>HR:</strong> kontrola podkladov na pohovor proti popisu pozície, porovnanie dvoch verzií internej smernice, kontrola, či sa v pracovnom poriadku neodkazuje na zrušenú prílohu.</li>
+            <li><strong>Administratíva:</strong> úprava prezentácií, kontrola čísel v reporte proti zdrojovej tabuľke, zjednotenie formátov v dlhom dokumente.</li>
+            <li><strong>Manažment:</strong> prvý draft reportu z dát, zhrnutie dlhých podkladov pred poradou.</li>
+            <li><strong>Obchod:</strong> čítanie hustých cenníkov a tabuliek, kontrola ponuky proti zadaniu klienta.</li>
+        </ul>
+        <p>Najväčší prínos vidím pri kontrole dokumentov, ktoré nikto nechce čítať celé, ale mali by sa prečítať celé. To je presne ten typ práce, ktorý nikto nerobí rád a robí sa zle.</p>
+
+        <h3 class="text-black dark:text-white">Prompt na kontrolu dokumentu proti internej smernici</h3>
+        <div class="prompt-box bg-gray-100 dark:bg-[#161616] text-black dark:text-gray-200">Si kontrolór interných dokumentov v slovenskej firme s 80 zamestnancami. Prikladám dva dokumenty: platnú internú smernicu a návrh nového dokumentu, ktorý z nej má vychádzať.<br><br>Tvoja úloha:<br>1. Nájdi každé miesto, kde si návrh a smernica odporujú.<br>2. Nájdi odkazy na prílohy, články alebo pozície, ktoré v smernici neexistujú alebo majú iné číslo.<br>3. Nájdi čísla, termíny a lehoty, ktoré sa v oboch dokumentoch líšia.<br><br>Výstup daj ako tabuľku: miesto v návrhu | čo nesedí | čo hovorí smernica | ako vážne to je (vysoká / stredná / nízka).<br><br>Nič neprepisuj a nenavrhuj nové znenie. Ak si pri niečom neistý, napíš to do samostatného riadka na konci namiesto toho, aby si hádal.</div>
+        <p>Posledná veta promptu je dôležitejšia, než vyzerá. Bez nej model radšej odpovie, než aby priznal neistotu, a vy potom overujete aj to, čo bolo v poriadku.</p>
+
+        <h2 class="text-black dark:text-white">4. Ešte jedna novinka v aplikácii Claude</h2>
+        <p>Spolu s novými modelmi pribudol v aplikácii aj nový typ výstupu, Claude 3D Builds, teda 3D model priamo v odpovedi. Nie je to náhodný doplnok. Obe verzie sa okrem kontroly dokumentov zlepšili najmä v priestorovej predstavivosti a v čítaní vizuálnych podkladov a 3D Builds je toho praktický prejav. Súvisí s tým aj spôsob, akým Claude tvorí obrázky a videá: nepoužíva na to generátor obrázkov, ale si na ne napíše kód. Od Clauda preto dostanete skôr presnú schému alebo vizualizáciu dát než ilustráciu.</p>
+        <p>Pre firemnú prax je zaujímavejšia druhá zmena. Ovládanie počítača, teda režim, v ktorom Claude vidí vašu obrazovku a klikne za vás, je dostupné na plánoch Pro, Max a Ultra v desktopovej aplikácii a v bete pre Team a Enterprise. Tomu sa venujem v samostatnom článku, lebo je to téma na dlhšie.</p>
+
+        <h2 class="text-black dark:text-white">Na čo si dať pozor</h2>
+        <p>Benchmarky bežali na najvyššom nastavení effort, čo nie je to, čo dostanete predvolene. Rozdiel medzi „model to zvládol v testovacích podmienkach" a „model to zvládne vo vašom zadaní v utorok ráno" tu stále platí.</p>
+        <p>Na benchmarku AutomationBench 1.5, ktorý meria firemné workflow, je Gemini 4 Neon lepší: 71,0 % oproti 63,0 % u Opusa 5.6. Na presne tú oblasť, ktorá firmy zaujíma najviac, teda Claude jednotkou nie je. Ak máte procesy postavené na Google Workspace, oplatí sa porovnať oboje na vlastnej úlohe, nie podľa tabuliek.</p>
+        <p>Ak voláte API, pozrite sa na dve veci pred prepnutím. Sonnet 5.6 má predvolený effort <strong>medium</strong>, zatiaľ čo Sonnet 5.5 mal <strong>high</strong>, takže integrácia, ktorá sa na predvolené nastavenie spoliehala, začne vracať iné výstupy. A Opus 5.6 vyžaduje 30-dňové uchovávanie dát, ak vaša organizácia nemá nárok na režim nulového uchovávania. Pre firmu, ktorá si uchovávanie dát strážila zmluvne, to je vec na vyriešenie vopred.</p>
+        <p>A ešte jedna vec, ktorá sa pri každom vydaní zabúda. <strong>Žiadna z týchto verzií nerieši to, čo vo firmách skutočne brzdí nasadenie AI.</strong> Brzdí ho, že nikto nemá určené, kto za výstup zodpovedá, a že ľudia nevedia, čo tam smú vložiť. To sa novým modelom nezlepší.</p>
+
+        <h2 class="text-black dark:text-white">Funguje to po slovensky?</h2>
+        <p>Slovenčina v Claude funguje dobre na čítanie aj na písanie a pri kontrole dokumentov som rozdiel oproti angličtine nezaznamenal. Kde to stále drhne, sú odborné výrazy z našej legislatívy: model si vie vymyslieť dôveryhodne znejúci názov paragrafu. Pri dokumentoch s odkazmi na zákony preto kontrolujte citácie ručne, aj keď zvyšok sedí.</p>
+
+        <h2 class="text-black dark:text-white">Čo z toho má zmysel pre vašu firmu</h2>
+        <p><strong>Hneď:</strong> vezmite jeden reálny dokument, ktorý už niekto skontroloval, a nechajte ho skontrolovať znova. Porovnanie vám o prínose povie viac než ktorýkoľvek benchmark.</p>
+        <p><strong>Po dohode s IT:</strong> určte, ktoré typy dokumentov tam smú ísť a ktoré nie. Toto je rozhodnutie na pätnásť minút, ktoré sa neskôr zle doháňa.</p>
+        <p><strong>Systémovo:</strong> ak kontrola funguje, zaraďte ju do procesu ako krok pred odoslaním, nie ako zvyk jedného šikovného človeka. Inak odíde spolu s ním.</p>
+
+        <h2 class="text-black dark:text-white">Vyskúšajte ešte dnes</h2>
+        <ol>
+            <li><strong>Dnes:</strong> vezmite smernicu, ktorú dobre poznáte, a pustite na ňu prompt vyššie. Skontrolujte, čo našiel a čo si vymyslel. Tú istú úlohu potom zadajte Sonnetu aj Opusu a porovnajte, či vám vyšší model priniesol niečo navyše.</li>
+            <li><strong>Tento týždeň:</strong> využite dvojnásobné limity, ktoré bežia do 3. januára, na dlhšie zadanie, aké by ste inak neskúšali.</li>
+            <li><strong>Do mesiaca:</strong> rozhodnite, či sa kontrolný krok oplatí zaradiť do procesu, a ak áno, pri ktorom type dokumentov.</li>
+        </ol>
+
+        <p>Posun medzi verziami 5.5 a 5.6 nie je skok, po ktorom by sa vo firmách malo niečo zásadne zmeniť. Jeho hodnota je v tom, čo naznačuje: modely sa prestávajú zlepšovať hlavne v písaní a začínajú sa zlepšovať v kontrole a v dotiahnutí úlohy do konca. Takto sa bude AI vo firmách používať aj o rok a je rozumné pripravovať sa na to už teraz, aj keď dnešná verzia ešte nie je dokonalá.</p>
+
+        <p>Pri zadaní „napíš mi text" je rozdiel medzi verziami malý. Pri zadaní „nájdi, čo tu nesedí" je to posun, ktorý stojí za hodinu vášho času tento týždeň.</p>
+        </div>
+
+    <aside class="mt-14 bg-gradient-to-br from-[#E60000] to-[#AA0000] text-white rounded-3xl p-8 lg:p-10">
+        <h2 class="text-2xl font-extrabold mb-3">Viete, ktoré dokumenty vo vašej firme nikto nečíta celé?</h2>
+        <p class="text-white/90 mb-6 leading-relaxed">Na workshope <strong>Základy AI pre celý tím</strong> prejdeme presne tieto veci na vašich vlastných dokumentoch a úlohách. Odnesiete si hotové prompty na kontrolu podkladov a jasné pravidlo, čo do AI nástrojov patrí a čo nie.</p>
+        <a href="../pre-firmy.html#workshop-zaklady" class="inline-block bg-white text-[#E60000] px-7 py-3.5 rounded-xl font-bold hover:bg-gray-100 transition-colors shadow-lg">Základy AI pre celý tím →</a>
+    </aside>
+</article>
+</main>
+
+<footer class="border-t border-gray-100 dark:border-gray-800 py-8">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-center gap-4 text-sm text-[#54595F] dark:text-gray-500">
+        <p>© <span data-year></span> Rasťo Kozlík · AI Konzultant. Všetky práva vyhradené.</p>
+        <span class="hidden sm:inline text-gray-300 dark:text-gray-700">|</span>
+        <a href="../ochrana-sukromia.html" class="underline hover:text-[#E60000]">Ochrana súkromia a cookies</a>
+        <span class="hidden sm:inline text-gray-300 dark:text-gray-700">|</span>
+        <a href="../obchodne-podmienky.html" class="underline hover:text-[#E60000]">Obchodné podmienky</a>
+    </div>
+    <p class="mt-3 px-4 text-center text-sm text-[#54595F] dark:text-gray-500">Ing. Rastislav Kozlík · Súvoz 1815/27, 911 01 Trenčín · IČO: 57 887 292</p>
+    <p class="mt-3 px-4 text-center text-sm text-[#54595F] dark:text-gray-500">Nie som platiteľ DPH. Uvedené ceny sú konečné.</p>
+</footer>
+
+<script>
+(function () {
+    document.querySelectorAll('[data-year]').forEach(function (el) {
+        el.textContent = new Date().getFullYear();
+    });
+    document.querySelectorAll('[data-theme-toggle]').forEach(function (b) {
+        b.addEventListener('click', function () {
+            var d = document.documentElement.classList.toggle('dark');
+            try { localStorage.setItem('rk-theme', d ? 'dark' : 'light'); } catch (e) {}
+        });
+    });
+})();
+</script>
+
+</body>
+</html>
