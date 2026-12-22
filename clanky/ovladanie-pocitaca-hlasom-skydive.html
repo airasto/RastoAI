@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="sk" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Ovládanie počítača hlasom bude téma roku 2027. U nás si naň väčšina ešte počká | Rasťo Kozlík</title>
+    <meta name="description" content="OpenAI spustil Skydive, ovládanie počítača hlasom v ChatGPT. Čo dokáže, kto si ho na Slovensku zapne a prečo sa oplatí ten smer sledovať.">
+    <meta name="robots" content="index, follow">
+    <link rel="canonical" href="https://rastoai.sk/clanky/ovladanie-pocitaca-hlasom-skydive.html">
+    <meta property="og:type" content="article">
+    <meta property="og:locale" content="sk_SK">
+    <meta property="og:title" content="Ovládanie počítača hlasom bude téma roku 2027. U nás si naň väčšina ešte počká">
+    <meta property="og:description" content="OpenAI spustil Skydive, ovládanie počítača hlasom v ChatGPT. Čo dokáže, kto si ho na Slovensku zapne a prečo sa oplatí ten smer sledovať.">
+    <meta property="og:url" content="https://rastoai.sk/clanky/ovladanie-pocitaca-hlasom-skydive.html">
+
+    <!-- Tailwind CSS -->
+        <!-- ===== Brand: favicon a ikony (Brand Kit 1 – červený) ===== -->
+    <link rel="icon" type="image/svg+xml" href="../assets/logo/favicon_RK_cervena.svg">
+    <link rel="alternate icon" type="image/png" href="../assets/logo/favicon_RK_cervena.png">
+    <link rel="apple-touch-icon" href="../assets/logo/favicon_RK_cervena.png">
+    <meta name="theme-color" content="#E60000" media="(prefers-color-scheme: light)">
+    <meta name="theme-color" content="#111111" media="(prefers-color-scheme: dark)">
+
+    <!-- ===== Brand: typografia Inter ===== -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <style>
+        html, body { font-family: 'Inter', ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Arial, sans-serif; }
+        h1, h2, h3, h4, h5, h6 { font-family: 'Inter', ui-sans-serif, system-ui, sans-serif; }
+        h1 { letter-spacing: -0.02em; }
+        h2, h3 { letter-spacing: -0.01em; }
+        code, pre, kbd, samp, .font-mono, .prompt { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; }
+    </style>
+
+    <link rel="stylesheet" href="../assets/tailwind.css">
+    <script>
+        try {
+            const s = localStorage.getItem('rk-theme');
+            if (s === 'dark' || (!s && window.matchMedia('(prefers-color-scheme: dark)').matches)) {
+                document.documentElement.classList.add('dark');
+            }
+        } catch (e) {}
+    </script>
+
+
+    <style>
+        .icon { width: 24px; height: 24px; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+        .art h2 { font-size: 1.6rem; line-height: 1.3; font-weight: 800; margin: 2.4rem 0 1rem; }
+        .art h3 { font-size: 1.2rem; font-weight: 700; margin: 1.8rem 0 .7rem; }
+        .art p  { margin: 0 0 1.1rem; line-height: 1.75; }
+        .art ul, .art ol { margin: 0 0 1.2rem 1.4rem; line-height: 1.7; }
+        .art ul { list-style: disc; }
+        .art ol { list-style: decimal; }
+        .art li { margin-bottom: .45rem; }
+        .art strong { font-weight: 700; }
+        .art .tip { border-left: 4px solid #E60000; padding: .9rem 1.2rem; border-radius: 0 .75rem .75rem 0; margin: 1.4rem 0; }
+        .art .prompt-box { font-family: ui-monospace, monospace; font-size: .9rem; padding: 1rem 1.2rem; border-radius: .75rem; margin: 1rem 0 1.4rem; }
+        .art table { width: 100%; border-collapse: collapse; margin: 1rem 0 1.5rem; font-size: .92rem; }
+        .art th { text-align: left; font-weight: 700; padding: .6rem .8rem; border-bottom: 2px solid #E60000; }
+        .art td { padding: .6rem .8rem; border-bottom: 1px solid rgba(128,128,128,.25); vertical-align: top; }
+    </style>
+</head>
+<body class="font-sans text-[#333333] dark:text-gray-300 bg-white dark:bg-[#0a0a0a] min-h-screen transition-colors duration-300">
+
+<svg xmlns="http://www.w3.org/2000/svg" class="hidden">
+    <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/></symbol>
+    <symbol id="i-moon" viewBox="0 0 24 24"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></symbol>
+    <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></symbol>
+    <symbol id="i-back" viewBox="0 0 24 24"><path d="m12 19-7-7 7-7"/><path d="M19 12H5"/></symbol>
+</svg>
+
+<nav class="sticky top-0 z-50 bg-white/90 dark:bg-[#0a0a0a]/90 backdrop-blur border-b border-gray-100 dark:border-gray-800 py-3">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex justify-between items-center">
+        <a href="../index.html" class="flex items-center gap-3 font-bold text-xl tracking-tighter text-black dark:text-white" aria-label="Rasťo Kozlík – AI Konzultant, domov">
+            <img src="../assets/logo/znacka_RK_svetla.svg" alt="Rasťo Kozlík – značka RK" width="106" height="40" class="h-8 w-auto shrink-0 block dark:hidden">
+            <img src="../assets/logo/znacka_RK.svg" alt="" aria-hidden="true" width="106" height="40" class="h-8 w-auto shrink-0 hidden dark:block">
+            <span class="hidden sm:inline">Rasťo <span class="text-[#E60000]">Kozlík</span></span> <span class="hidden sm:inline text-[#54595F] font-light">|</span> <span class="hidden sm:inline text-xs uppercase tracking-widest font-medium mt-1 text-[#54595F] dark:text-gray-400">AI Konzultant</span>
+        </a>
+        <div class="flex items-center gap-3">
+            <a href="./" class="flex items-center gap-2 text-sm font-medium text-[#333333] dark:text-gray-300 hover:text-[#E60000] transition-colors">
+                <svg class="icon w-4 h-4"><use href="#i-back"/></svg> Všetky články
+            </a>
+            <button data-theme-toggle aria-label="Prepnúť svetlý/tmavý režim" class="p-2 rounded-full text-[#333333] dark:text-gray-200 hover:bg-gray-100 dark:hover:bg-gray-800 transition-colors">
+                <svg class="icon w-5 h-5 hidden dark:block"><use href="#i-sun"/></svg>
+                <svg class="icon w-5 h-5 dark:hidden"><use href="#i-moon"/></svg>
+            </button>
+        </div>
+    </div>
+</nav>
+
+<main>
+<article class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8 py-14">
+
+    <header class="mb-10">
+        <span class="inline-flex items-center gap-2 bg-[#FFF5F5] dark:bg-[#E60000]/10 text-[#E60000] text-xs font-bold tracking-widest uppercase px-4 py-1.5 rounded-full border border-[#E60000]/20 dark:border-[#E60000]/30">Pre firmy</span>
+        <h1 class="text-3xl lg:text-5xl font-extrabold text-black dark:text-white mt-5 leading-tight">Ovládanie počítača hlasom bude téma roku 2027. U nás si naň väčšina ešte počká</h1>
+        <div class="flex items-center gap-4 mt-5 text-sm text-[#54595F] dark:text-gray-400">
+            <span class="flex items-center gap-1.5"><svg class="icon w-4 h-4"><use href="#i-clock"/></svg> 5 min čítania</span>
+            <span>·</span><span>December 2026</span>
+            <span>·</span><span>Rasťo Kozlík</span>
+        </div>
+    </header>
+
+    <div class="art text-[17px]">
+        <p class="text-lg font-medium text-black dark:text-white">OpenAI spustil Skydive, ovládanie počítača priamo v desktopovej aplikácii ChatGPT. Poviete alebo napíšete, čo chcete, a model na vašej obrazovke kliká, píše a prechádza medzi aplikáciami. Začínal na macOS a od 18. decembra je aj vo Windows. S plánmi Plus a Pro ho na Slovensku zatiaľ nezapnete. Dostupný je firmám s programom Premium v ChatGPT Business a do 2. januára si ho môžu na hodinu týždenne vyskúšať aj predplatitelia Standard. Sledovať ho sa oplatí aj tak, lebo ukazuje, ako budeme s počítačom pracovať.</p>
+
+        <h2 class="text-black dark:text-white">Rýchlosť, pri ktorej to už začína dávať zmysel</h2>
+        <p>AI vie ovládať počítač už dlhšie. Doteraz to však vyzeralo tak, že si model spravil snímku obrazovky, vyhodnotil ju, klikol a spravil ďalšiu. Kým prešiel celú úlohu, mali ste ju dávno hotovú sami.</p>
+        <p>Skydive sleduje obraz a zvuk plochy priebežne. Podľa interných meraní reaguje 17-krát rýchlejšie než doterajšie ovládanie počítača v ChatGPT, v najrýchlejšom režime 26-krát. Testovacia úloha mu trvá približne 2 minúty namiesto 11. <strong>To už je podstatný rozdiel na to, aby sme ovládanie počítača cez AI začali brať vážne. Doteraz bolo na bežnú prácu neznesiteľne pomalé.</strong></p>
+        <p>Ovládanie počítača má aj Claude. Funguje však cez snímky obrazovky a Anthropic ho v dokumentácii odporúča na úlohy, pri ktorých na rýchlosti nezáleží, napríklad na zber informácií na pozadí. So Skydive sedíte pri počítači, hovoríte a práca sa deje pred vami.</p>
+
+        <h2 class="text-black dark:text-white">Čo Skydive dokáže</h2>
+        <ul>
+            <li><strong>Ovláda aplikácie:</strong> kliká, píše a prechádza medzi oknami.</li>
+            <li><strong>Reaguje na hlas aj text:</strong> zadanie môžete povedať alebo napísať.</li>
+            <li><strong>Ukazuje, čo robí:</strong> na obrazovku kreslí poznámky a vysvetlivky.</li>
+            <li><strong>Pýta sa pred rizikovým krokom:</strong> zastaví sa napríklad pred odoslaním správy alebo trvalým zmazaním súboru.</li>
+            <li><strong>Dá sa zastaviť:</strong> tlačidlom Stop, na Macu aj dvojitým Escape. Pohyb myšou ho môže pozastaviť, niektoré kroky však môžu ešte dobehnúť.</li>
+        </ul>
+
+        <h2 class="text-black dark:text-white">Kto si ho môže zapnúť</h2>
+        <div class="overflow-x-auto">
+        <table>
+            <tr><th>Plán</th><th>Slovensko</th><th>Orientačný týždenný limit</th></tr>
+            <tr><td><strong>Plus</strong></td><td>nie</td><td>-</td></tr>
+            <tr><td><strong>Pro 100 / 200 / 500</strong></td><td>zatiaľ nie</td><td>5 / 10 / 25 hodín</td></tr>
+            <tr><td><strong>Business Standard</strong></td><td>len ukážka do 2. januára</td><td>do 60 minút</td></tr>
+            <tr><td><strong>Business Premium</strong></td><td>áno</td><td>5 hodín</td></tr>
+        </table>
+        </div>
+        <p>Obmedzenie pre Pro platí v celom Európskom hospodárskom priestore, vo Veľkej Británii a Švajčiarsku. Limit nie je samostatný, Skydive čerpá z bežného využitia ChatGPT a Codexu.</p>
+
+        <h2 class="text-black dark:text-white">Čo to spraví s prácou, keď to dorazí</h2>
+        <p>Predstavte si, že pred vás postavia softvér, ktorý ste v živote nevideli. Dnes nasleduje školenie, manuál a pár týždňov hľadania, kde je ktoré tlačidlo. S takýmto ovládaním si k nemu sadnete, poviete, čo potrebujete, a AI v ňom nájde cestu za vás.</p>
+        <p><strong>V podstate tak začnete ovládať akýkoľvek softvér, ktorý pred vás postavia.</strong> Nezáleží na tom, či ste z HR, z účtovníctva, z obchodu alebo z výroby. Aplikácia ani nemusí mať vlastnú AI funkciu, stačí, že je na obrazovke.</p>
+        <p>Zmení sa tým aj to, čo budeme od ľudí potrebovať. Poznať každé menu v systéme prestane byť výhoda. Dôležitejšie bude vedieť presne povedať, čo má byť výsledkom, a spoznať, keď výsledok nesedí. Účtovníčka teda stále musí rozumieť účtovníctvu, len už nemusí vedieť naspamäť, kde sa v programe čo zadáva.</p>
+
+        <h2 class="text-black dark:text-white">Čo potenciálne využijete po sprístupnení</h2>
+        <ul>
+            <li><strong>Nový systém bez dlhého zaúčania:</strong> poviete, čo chcete spraviť, a pritom sledujete, kadiaľ sa k tomu ide.</li>
+            <li><strong>Prepisovanie medzi systémami:</strong> údaje kandidáta zo životopisu do personálneho systému, údaje z faktúry do interného formulára.</li>
+            <li><strong>CRM po stretnutí:</strong> nadiktujete, na čom ste sa s klientom dohodli, a AI doplní príslušné polia.</li>
+            <li><strong>Starší firemný softvér:</strong> ovládnete hlasom aj program, ktorý sa s ničím prepojiť nedá.</li>
+            <li><strong>Reporty z viacerých miest:</strong> AI otvorí potrebné aplikácie, vyberie čísla a vloží ich do jednej tabuľky.</li>
+            <li><strong>Práca bez myši a klávesnice:</strong> pomôže ľuďom, ktorým dlhé klikanie robí problém, aj tým, ktorí majú práve plné ruky.</li>
+        </ul>
+
+        <h2 class="text-black dark:text-white">Na čo si dať pozor</h2>
+        <p><strong>Slovenčina zatiaľ nie je oficiálne podporovaná.</strong> OpenAI ju v návode k Skydive neuvádza, preto s ňou pri hlasovom ovládaní zatiaľ nepočítajte.</p>
+        <p><strong>Model vidí to, čo je na obrazovke.</strong> Teda aj otvorenú mzdovú tabuľku či súkromnú správu. OpenAI uvádza, že obraz, video ani zvuk z mikrofónu neukladá. Ak však bezpečnostná kontrola niečo označí, môže si nechať prepisy, textové zhrnutia obrazovky a záznam krokov.</p>
+        <p><strong>Rýchlosť má strop.</strong> Pomalý podnikový systém zostane pomalý, aj keď ho ovláda AI.</p>
+        <p><strong>Za výsledok zodpovedáte stále vy.</strong> Skydive sa opýta pred odoslaním správy, ale či je v nej správna suma, musíte skontrolovať sami.</p>
+
+        <h2 class="text-black dark:text-white">Čo z toho má zmysel pre vašu firmu</h2>
+        <p><strong>Hneď:</strong> ak máte ChatGPT Business, vyskúšajte ho na jednej úlohe bez citlivých údajov. Ostatní si zatiaľ môžu všímať, pri ktorých programoch sa ľudia najviac trápia.</p>
+        <p><strong>Po dohode s IT:</strong> určte, ktoré systémy a údaje nesmú byť na obrazovke, keď ju AI sleduje.</p>
+        <p><strong>Systémovo:</strong> pri dvoch systémoch, ktoré sa dajú prepojiť integráciou, zvoľte integráciu. Ovládanie obrazovky si nechajte na miesta, kde to nejde.</p>
+        <p>Skydive dnes nie je dokonalý a väčšina z nás si ho zatiaľ ani nezapne. Určuje však smer, ktorým budeme AI používať: menej klikania, viac zadávania, často hlasom. Myslím si, že práve toto bude jedna z hlavných tém roku 2027.</p>
+        </div>
+
+    <aside class="mt-14 bg-gradient-to-br from-[#E60000] to-[#AA0000] text-white rounded-3xl p-8 lg:p-10">
+        <h2 class="text-2xl font-extrabold mb-3">Ktorú prácu by ste počítaču najradšej nadiktovali?</h2>
+        <p class="text-white/90 mb-6 leading-relaxed">Na workshope <strong>Pokročilé využitie AI</strong> prejdeme opakované úlohy vášho tímu a úvod do AI agentov a automatizácie. Odnesiete si nastaveného asistenta a návrh jedného automatizovaného procesu.</p>
+        <a href="../pre-firmy.html#workshop-pokrocile" class="inline-block bg-white text-[#E60000] px-7 py-3.5 rounded-xl font-bold hover:bg-gray-100 transition-colors shadow-lg">Pokročilé využitie AI →</a>
+    </aside>
+</article>
+</main>
+
+<footer class="border-t border-gray-100 dark:border-gray-800 py-8">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-center gap-4 text-sm text-[#54595F] dark:text-gray-500">
+        <p>© <span data-year></span> Rasťo Kozlík · AI Konzultant. Všetky práva vyhradené.</p>
+        <span class="hidden sm:inline text-gray-300 dark:text-gray-700">|</span>
+        <a href="../ochrana-sukromia.html" class="underline hover:text-[#E60000]">Ochrana súkromia a cookies</a>
+        <span class="hidden sm:inline text-gray-300 dark:text-gray-700">|</span>
+        <a href="../obchodne-podmienky.html" class="underline hover:text-[#E60000]">Obchodné podmienky</a>
+    </div>
+    <p class="mt-3 px-4 text-center text-sm text-[#54595F] dark:text-gray-500">Ing. Rastislav Kozlík · Súvoz 1815/27, 911 01 Trenčín · IČO: 57 887 292</p>
+    <p class="mt-3 px-4 text-center text-sm text-[#54595F] dark:text-gray-500">Nie som platiteľ DPH. Uvedené ceny sú konečné.</p>
+</footer>
+
+<script>
+(function () {
+    document.querySelectorAll('[data-year]').forEach(function (el) {
+        el.textContent = new Date().getFullYear();
+    });
+    document.querySelectorAll('[data-theme-toggle]').forEach(function (b) {
+        b.addEventListener('click', function () {
+            var d = document.documentElement.classList.toggle('dark');
+            try { localStorage.setItem('rk-theme', d ? 'dark' : 'light'); } catch (e) {}
+        });
+    });
+})();
+</script>
+
+</body>
+</html>
