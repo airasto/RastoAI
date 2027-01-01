@@ -40,8 +40,10 @@ document.querySelectorAll('[data-year]').forEach(el => el.textContent = new Date
 /* =========================================================
    E-MAIL GATE
    Prvá časť článku je viditeľná, zvyšok je rozmazaný.
-   Po zadaní e-mailu sa obsah odomkne (a zostane odomknutý
-   vďaka localStorage – platí pre všetky články).
+   Správa sa rovnako ako formulár na prompty (site.js): článok sa
+   odomkne, až keď sa e-mail naozaj odošle Rasťovi. Pri chybe ostane
+   zamknutý a čitateľ uvidí hlášku. Odomknutie platí pre všetky
+   články (localStorage).
    ========================================================= */
 (function () {
     const KEY = 'rk-clanky-odomknute';
@@ -67,7 +69,7 @@ document.querySelectorAll('[data-year]').forEach(el => el.textContent = new Date
         statusEl.textContent = msg;
         statusEl.className = 'mt-4 text-center text-sm font-semibold rounded-xl px-4 py-3 ' +
             (ok ? 'bg-green-100 dark:bg-green-950/50 text-green-700 dark:text-green-400'
-                : 'bg-red-100 dark:bg-red-950/50 text-red-700 dark:text-red-400');
+                : 'bg-[#FFF5F5] dark:bg-[#E60000]/10 text-[#AA0000] dark:text-[#FF4D4D]');
     }
 
     const configured = CONFIG.EMAILJS_PUBLIC_KEY && !CONFIG.EMAILJS_PUBLIC_KEY.startsWith('TVOJ_');
@@ -81,20 +83,23 @@ document.querySelectorAll('[data-year]').forEach(el => el.textContent = new Date
         if (!consentEl.checked) { showStatus('Pre odomknutie článku je potrebný súhlas so spracovaním e-mailu.', false); return; }
 
         btn.disabled = true;
-        showStatus('Odomykám…', true);
+        showStatus('Odosielam…', true);
 
-        if (configured && window.emailjs) {
-            try {
-                await emailjs.send(CONFIG.EMAILJS_SERVICE_ID, CONFIG.EMAILJS_TEMPLATE_NOTIFY, {
-                    user_email: email,
-                    to_email: CONFIG.NOTIFY_EMAIL,
-                    page_url: window.location.href,
-                    date: new Date().toLocaleString('sk-SK')
-                });
-            } catch (err) {
-                console.error('EmailJS error:', err);
-                /* lead sa nestratí úplne – článok aj tak odomkneme, ale chybu zalogujeme */
-            }
+        try {
+            if (!configured || !window.emailjs) throw new Error('EmailJS nie je dostupný');
+            const h1 = document.querySelector('h1');
+            await emailjs.send(CONFIG.EMAILJS_SERVICE_ID, CONFIG.EMAILJS_TEMPLATE_NOTIFY, {
+                user_email: email,
+                to_email: CONFIG.NOTIFY_EMAIL,
+                message: 'Odomknutie článku: ' + (h1 ? h1.textContent.trim() : document.title),
+                page_url: window.location.href,
+                date: new Date().toLocaleString('sk-SK')
+            });
+        } catch (err) {
+            console.error('EmailJS error:', err);
+            showStatus('Niečo sa pokazilo. Skúste to znova, alebo mi napíšte na ' + CONFIG.NOTIFY_EMAIL, false);
+            btn.disabled = false;
+            return;
         }
 
         try { localStorage.setItem(KEY, '1'); } catch (e2) {}

@@ -63,8 +63,10 @@
         .art th { text-align: left; font-weight: 700; padding: .6rem .8rem; border-bottom: 2px solid #E60000; }
         .art td { padding: .6rem .8rem; border-bottom: 1px solid rgba(128,128,128,.25); vertical-align: top; }
         .gated-locked { max-height: 480px; overflow: hidden; }
+        @media (max-width: 639px) { .gated-locked { max-height: 760px; } }
         .gated-locked > * { filter: blur(6px); user-select: none; pointer-events: none; }
     </style>
+    <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
 </head>
 <body class="font-sans text-[#333333] dark:text-gray-300 bg-white dark:bg-[#0a0a0a] min-h-screen transition-colors duration-300">
 
@@ -124,7 +126,10 @@
         <p>Najväčšia zmena. Do poľa na zadanie napíšete zavináč a začnete písať názov funkcie — v slovenskom rozhraní sa volá <strong>@Kresliť</strong> („Nakresliť a priložiť obrázok“), v anglickom <strong>@Sketch</strong>. Stačí napísať <code>@kre</code> a funkcia sa ponúkne sama.</p>
         <p>Otvorí sa jednoduché kresliace okno a v ňom myšou načrtnete, čo kde má byť — nadpis hore, produkt vľavo, logo v rohu. Model tú skicu berie ako záväznú predlohu kompozície.</p>
         <p>Nástroj vyzerá ako Skicár z Windows 95 a to je v poriadku. Nejde o kreslenie. Ide o to, aby ste nemuseli tri zadania za sebou vysvetľovať, že fotoaparát má byť vpravo a nie v strede.</p>
+    </div>
 
+    <div id="gate-wrap" class="relative">
+        <div id="gated" class="gated-locked art text-[17px]">
         <h2 class="text-black dark:text-white">2. Šablóny pre bežné formáty</h2>
         <p>Druhou novinkou sú predpripravené formáty — plagáty, produktové fotografie, merch. Vyberiete typ a ChatGPT vás prevedie sériou otázok namiesto toho, aby čakal na jedno dlhé zadanie.</p>
         <p>Pre koho to má zmysel: firma bez grafika, ktorá potrebuje oznam na nástenku, vizuál na podujatie alebo jednoduchý príspevok. Nenahradí to grafika pri veciach, ktoré idú do tlače alebo majú držať vizuálnu identitu. Na interný oznam to stačí bohato.</p>
@@ -159,6 +164,33 @@
         <p>Nečakám, že to nahradí grafika. Čakám, že to zníži počet vecí, ktoré grafik dostáva na stôl zbytočne — a to je pri malej firme rozdiel, ktorý je cítiť.</p>
         </div>
 
+        <div id="gate-overlay" class="absolute inset-x-0 bottom-0 pt-40 bg-gradient-to-t from-white via-white/95 to-transparent dark:from-[#0a0a0a] dark:via-[#0a0a0a]/95">
+            <div class="max-w-xl mx-auto bg-gray-50 dark:bg-[#141414] rounded-3xl border border-gray-200 dark:border-gray-800 p-8 shadow-xl">
+                <div class="flex items-center justify-center gap-2 text-[#E60000] mb-3"><svg class="icon w-5 h-5"><use href="#i-lock"/></svg><span class="text-xs font-bold tracking-widest uppercase">Pokračovanie článku</span></div>
+                <h3 class="text-xl font-bold text-black dark:text-white mb-2 text-center">Odomknite si celý článok zadarmo</h3>
+                <p class="text-sm text-[#54595F] dark:text-gray-400 text-center mb-6">Zadajte e-mail a okamžite sa vám odomknú všetky články na tomto webe.</p>
+                <form id="gate-form" novalidate>
+                    <div class="flex flex-col sm:flex-row gap-3">
+                        <label for="gate-email" class="sr-only">Váš e-mail</label>
+                        <input type="email" id="gate-email" name="email" required placeholder="vas@email.sk"
+                            class="flex-grow px-5 py-3.5 rounded-xl border-2 border-gray-200 dark:border-gray-700 bg-white dark:bg-[#0f0f0f] text-black dark:text-white focus:border-[#E60000] focus:outline-none transition-colors">
+                        <button type="submit" id="gate-submit"
+                            class="bg-[#E60000] hover:bg-[#C80000] disabled:opacity-60 disabled:cursor-not-allowed text-white px-7 py-3.5 rounded-xl font-bold transition-all shadow-lg hover:shadow-xl whitespace-nowrap">
+                            Odomknúť článok
+                        </button>
+                    </div>
+                    <label class="flex items-start gap-3 mt-4 cursor-pointer">
+                        <input type="checkbox" id="gate-consent" required class="mt-1 w-4 h-4 accent-[#E60000]">
+                        <span class="text-xs text-[#54595F] dark:text-gray-400 leading-relaxed">
+                            Súhlasím so spracovaním e-mailovej adresy na sprístupnenie obsahu a občasných praktických AI tipov. Odhlásiť sa môžete kedykoľvek. Viac v <a href="../ochrana-sukromia.html" class="underline hover:text-[#E60000]">zásadách ochrany súkromia</a>.
+                        </span>
+                    </label>
+                    <p id="gate-status" class="hidden"></p>
+                </form>
+            </div>
+        </div>
+    </div>
+
     <aside class="mt-14 bg-gradient-to-br from-[#E60000] to-[#AA0000] text-white rounded-3xl p-8 lg:p-10">
         <h2 class="text-2xl font-extrabold mb-3">Potrebujete vo firme vizuály rýchlejšie, než ich stíha externista?</h2>
         <p class="text-white/90 mb-6 leading-relaxed">Na workshope <strong>Základy AI pre celý tím</strong> prejdeme presne tieto nástroje na vašich vlastných úlohách. Odídete s vlastnými zadaniami a s jasnou predstavou, kde AI pomôže a kde vás bude zdržiavať.</p>
@@ -179,19 +211,7 @@
     <p class="mt-3 px-4 text-center text-sm text-[#54595F] dark:text-gray-500">Nie som platiteľ DPH. Uvedené ceny sú konečné.</p>
 </footer>
 
-<script>
-(function () {
-    document.querySelectorAll('[data-year]').forEach(function (el) {
-        el.textContent = new Date().getFullYear();
-    });
-    document.querySelectorAll('[data-theme-toggle]').forEach(function (b) {
-        b.addEventListener('click', function () {
-            var d = document.documentElement.classList.toggle('dark');
-            try { localStorage.setItem('rk-theme', d ? 'dark' : 'light'); } catch (e) {}
-        });
-    });
-})();
-</script>
+<script src="./gate.js"></script>
 
 </body>
 </html>
